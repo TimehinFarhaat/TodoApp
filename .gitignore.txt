@@ -1,0 +1,9 @@
+# Flutter
+todo_ui/build/
+todo_ui/.dart_tool/
+todo_ui/.packages
+todo_ui/pubspec.lock
+
+# Node.js / Express
+todo_api/node_modules/
+todo_api/.env
